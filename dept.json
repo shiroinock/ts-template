@@ -1,0 +1,77 @@
+{
+  "lockfile": "./pnpm-lock.yaml",
+  "format": "pnpm-lock.yaml",
+  "weights": {
+    "major": 30,
+    "minor": 3,
+    "patch": 1
+  },
+  "total": 7,
+  "lag": {
+    "major": 0,
+    "minor": 1,
+    "patch": 4
+  },
+  "packages": 4,
+  "outdated": 3,
+  "errors": 0,
+  "libyear": 0.5058768093898142,
+  "rows": [
+    {
+      "name": "typescript",
+      "package": "typescript",
+      "kind": "dev",
+      "current": "7.0.2",
+      "latest": "7.1.2",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+      },
+      "score": 3,
+      "libyear": 0.4441246799503131
+    },
+    {
+      "name": "vite",
+      "package": "vite",
+      "kind": "dev",
+      "current": "8.4.1",
+      "latest": "8.4.4",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 3
+      },
+      "score": 3,
+      "libyear": 0.03651703551600882
+    },
+    {
+      "name": "@biomejs/biome",
+      "package": "@biomejs/biome",
+      "kind": "dev",
+      "current": "2.6.10",
+      "latest": "2.6.11",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.025235093923492283
+    },
+    {
+      "name": "vitest",
+      "package": "vitest",
+      "kind": "dev",
+      "current": "5.1.2",
+      "latest": "5.1.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    }
+  ]
+}
